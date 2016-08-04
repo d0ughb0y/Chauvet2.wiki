@@ -13,4 +13,9 @@ Submitted design.
 Actual board.     
 ![Actual board](http://i1193.photobucket.com/albums/aa352/jerrysy/controller/507B17D4-AE50-47C2-BC93-CF46E2EA978C.jpg)    
 Individual boards.    
-![Individual boards](http://i1193.photobucket.com/albums/aa352/jerrysy/controller/4AD410F3-16D4-4A89-BE0B-8AA0312B2AD3.jpg)
+![Individual boards](http://i1193.photobucket.com/albums/aa352/jerrysy/controller/4AD410F3-16D4-4A89-BE0B-8AA0312B2AD3.jpg)    
+### August 3, 2016
+Finished assembling the first board. The bank of 4 pin headers are for connecting to various sensors, pwm, etc. It is up to the DIYer what kind of connection to use. I plan to use mini USB-B connectors. The 16 pin IO can be used to control outlet relays, or general purpose IO.  The 2x4 pin headers are for selecting PWM 0-3 voltage, 5v or 10v.    
+![](http://i1193.photobucket.com/albums/aa352/jerrysy/controller/IMG_2060.jpg)![](http://i1193.photobucket.com/albums/aa352/jerrysy/controller/IMG_2061.jpg)    
+![](http://i1193.photobucket.com/albums/aa352/jerrysy/controller/IMG_2063.jpg)    
+I will start working on the software tomorrow.
